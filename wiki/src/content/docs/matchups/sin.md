@@ -4,6 +4,13 @@ description: 2HSガード時は昇竜で割れる
 versions:
   - "2.02"
 opponent: シン
+videos:
+  - url: /media/videos/202611/5683e319-0c95-4b1a-845d-cbef83505887.mp4
+    title: 5HSに昇竜（1）
+  - url: /media/videos/202611/7fb5258e-5a4a-43ef-a47e-ae3f04435332.mp4
+    title: 5HSに昇竜（2）
+  - url: /media/videos/202611/4b9b6e08-c2f6-4b4e-929d-f3ac1207b59f.mp4
+    title: エルクを読んで投げる
 tags:
   - シン
   - 昇竜
@@ -26,6 +33,11 @@ tags:
 - 中段を立ってガードできると、向こうは崩しに困ってくるらしい
 - ゲージがあったら中段警戒
 
+## 割り込み・投げ
+- シンの **5HS**（旗をくるくる回す技）が見えたら、昇竜を振ってよい
+- エルクが読めていたら投げられる
+
 ---
 > 出典：GGST-Beginners Discord「#シン対策」 はちやん（2026/11/14）
 > 出典（追記）：Discord「BRIDGET LAB」 はちやん（2026/11/25）
+> 出典（追記）：Discord「BRIDGET LAB」 はちやん（2026/11/29）
