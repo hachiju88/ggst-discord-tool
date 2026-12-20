@@ -930,3 +930,6 @@ body {
 @media (min-width: 50rem) {
   .sidebar-pane { background: color-mix(in srgb, var(--sl-color-black) 55%, transparent); backdrop-filter: blur(4px); }
 }
+
+/* 表の中の技の絵（キャラ対策の「絵で覚える」など）は小さく並べる */
+.sl-markdown-content td img { display: block; width: auto; max-width: 6rem; max-height: 5rem; object-fit: contain; margin: 0 auto; }
